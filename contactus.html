@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Let's Talk Business | Tech Zone</title>
+  <link rel="stylesheet" href="./Contact.css">
+  <link rel="stylesheet" href="responsive.css">
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+</head>
+
+<body>
+
+  <script src="script.js"></script>
+
+  <header>     
+  <nav class="navbar-container">
+    <a class="logo" href="index.html"><img src="./logo-img.png" alt=""></a>
+    <ul class="navbar-links">
+      <li><a href="services.html">What We Do</a></li>
+      <li><a href="aboutus.html">Who We Are</a></li>
+<li><a href="registration.html">Join Tech Zone</a></li>
+      <li><a href="explore.html" class="cta-btn">Explore Careers</a></li>
+<li><a href="contactus.html" class="cta-btn">Let's Talk Business</a></li>
+            <i class="ri-menu-3-line"></i>
+
+    </ul>
+  </nav>
+    </header>
+  <section class="business-contact">
+    <h1>Let's Talk Business</h1>
+    <form onsubmit="return validateContactForm() " novalidate class="contact-form">
+   <label>First Name<input type="text" name="firstName" ></label>
+      <label>Last Name<input type="text" name="lastName" ></label>
+<label>Email<input type="email" name="email" ></label>
+      <label>Phone Number<input type="tel" name="phone" ></label>
+      <label>Budget
+        <select name="budget" required>
+          <option value="">Your Budget</option>
+     <option value="undecided">Undecided</option>
+          <option value="<10000"> 10,000</option>
+    <option value="10000-20000">10,000 - 20,000</option>
+          <option value="20000-50000">20,000 - 50,000</option>
+          <option value="50000-100000">50,000 - 100,000</option>
+          <option value=">100000"> 100,000</option>
+        </select>
+      </label>
+      <label>Company Name<input type="text" name="companyName" required></label><label>Company Domain <input type="url" name="companyDomain"></label>
+      <label>Region
+        <select name="region" required>
+          <option value="">Please Select</option>
+    <option value="mena">Middle East & North Africa</option>
+          <option value="usa">USA</option>
+          <option value="canada">Canada</option>
+    <option value="ksa">Kingdom of Saudi Arabia</option>
+          <option value="aus_nz">Australia & New Zealand</option>
+          <option value="asia">Asia</option>
+          <option value="europe">Europe</option>
+          <option value="rest">Rest of World</option> </select>
+      </label>
+      <label>Project Details<textarea name="details" required placeholder="Project Details*"></textarea></label>
+      <button type="submit">Submit</button></form>
+  </section>
+
+ <footer class="techzone-footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <h2 class="footer-logo">Tech Zone</h2>
+ <p>Leading software and product development partner for your business innovation.</p>
+    </div>
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+ <ul>
+        <li><a href="services.html">What We Do</a></li>
+  <li><a href="aboutus.html">Who We Are</a></li>
+        <li><a href="contactus.html">Contact Us</a></li>
+      </ul></div>
+    <div class="footer-contact">
+      <h3>Contact Info</h3>
+      <p>Email: <a >info@techzone.com</a></p>
+  <p>Phone: +92 312 1234567</p>
+      <div class="footer-social">
+        <a href="#" aria-label="LinkedIn"><i class="ri-linkedin-box-fill"></i></a>
+  <a href="#" aria-label="Facebook"><i class="ri-facebook-circle-fill"></i></a>
+        <a href="#" aria-label="Instagram"><i class="ri-instagram-fill"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Tech Zone. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>

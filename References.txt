@@ -1,0 +1,10 @@
+Some of the text content, ideas, and structure of this website were adapted from the official Devsinc website
+for educational purposes only. The website presented here is a  project under the name "TechZone".
+
+Reference :  https://www.devsinc.com
+Reference : https://www.devsinc.com/career
+Reference : https://apply.workable.com/devsinc-17
+
+
+Note : The External Youtube Link can;t be used in  Video and Audio Tag ..
+That's why i used iframes tag to use direct youtube video ..
