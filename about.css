@@ -92,7 +92,7 @@ nav a.active {
 
 
 .who-header {
-    margin-top: 75px;
+    margin-top: 64px;
   position: relative;
   display: flex;
   align-items: center;
@@ -352,27 +352,115 @@ nav a.active {
 }
 
 
-.dark-mode {
-    /* background-color: #121212; */
-    color: #ffffff;
+
+
+body.dark-mode {
+  background-color: #0f172a !important;
+  color: #e5e7eb !important;
 }
 
-.dark-mode header,
-.dark-mode nav,
-.dark-mode footer {
-    background-color: #1e1e1e;
+body.dark-mode section,
+body.dark-mode div,
+body.dark-mode main,
+body.dark-mode header,
+body.dark-mode footer,
+body.dark-mode article,
+body.dark-mode aside {
+  background-color: #0f172a !important;
+  color: #e5e7eb !important;
 }
 
-.dark-mode a {
-    color: #4da6ff;
+body.dark-mode nav {
+  background-color: #020617 !important;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.7);
 }
-/* 
-.dark-mode .card,
-.dark-mode .box,
-.dark-mode .service 
 
-{
-    background-color: #222;
-    border: 1px solid #333;
-} */
+body.dark-mode nav a {
+  color: #e5e7eb !important;
+}
+
+body.dark-mode nav a:hover {
+  color: #38bdf8 !important;
+}
+
+body.dark-mode button,
+body.dark-mode .nav-btn {
+  background-color: #020617 !important;
+  color: #e5e7eb !important;
+  border: 1px solid #38bdf8 !important;
+}
+
+body.dark-mode button:hover,
+body.dark-mode .nav-btn:hover {
+  background: linear-gradient(135deg, #0284c7, #0ea5e9) !important;
+  color: #fff !important;
+}
+
+body.dark-mode .card,
+body.dark-mode .box,
+body.dark-mode .service-card,
+body.dark-mode .feature,
+body.dark-mode .content {
+  background-color: #020617 !important;
+  color: #e5e7eb !important;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode h6 {
+  color: #f8fafc !important;
+}
+
+body.dark-mode p,
+body.dark-mode span,
+body.dark-mode li,
+body.dark-mode label {
+  color: #cbd5f5 !important;
+}
+
+
+body.dark-mode a {
+  color: #38bdf8 !important;
+}
+
+body.dark-mode a:hover {
+  color: #7dd3fc !important;
+}
+
+
+body.dark-mode input,
+body.dark-mode textarea,
+body.dark-mode select {
+  background-color: #020617 !important;
+  color: #e5e7eb !important;
+  border: 1px solid #38bdf8 !important;
+}
+
+body.dark-mode input::placeholder,
+body.dark-mode textarea::placeholder {
+  color: #94a3b8;
+}
+
+body.dark-mode footer {
+  background-color: #020617 !important;
+  color: #e5e7eb !important;
+  border-top: 1px solid #38bdf8;
+}
+
+
+body.dark-mode button[style*="position: fixed"] {
+  background: linear-gradient(135deg, #0284c7, #0ea5e9) !important;
+  color: #fff !important;
+}
+
+
+body.dark-mode * {
+  background-image: none !important;
+}
+
 

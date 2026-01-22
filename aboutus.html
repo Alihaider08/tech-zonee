@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="shortcut icon" href="favicon.png" type="image/x-icon">
 
   <title>Who We Are | Tech Zone</title>
   <link rel="stylesheet" href="about.css">
@@ -20,12 +21,12 @@
   <nav class="navbar-container">
     <a class="logo" href="index.html"><img src="./logo-img.png" alt=""></a>
     <ul class="navbar-links">
-      <li><a href="services.html">What We Do</a></li>
-<li><a href="aboutus.html">Who We Are</a></li>
-      <li><a href="registration.html">Join Tech Zone</a></li>
-<li><a href="explore.html" class="cta-btn">Explore Careers</a></li>
+      <li><a href="services.html">WHAT WE DO</a></li>
+<li><a href="aboutus.html">WHO WE ARE</a></li>
+<li><a href="explore.html" class="cta-btn" style="background: white; color: #11406e; border: 1px solid #11406e;">Explore Careers</a></li>
       <li><a href="contactus.html" class="cta-btn">Let's Talk Business</a></li>
-      <i class="ri-menu-3-line"></i>
+
+
 
     </ul>
   </nav>
@@ -104,7 +105,7 @@
   </section>
   <section class="who-form">
     <h2>Contact Us</h2>
-    <form>
+    <form  onsubmit="return validateContactForm() " novalidate>
       <label>Full Name<input type="text" required></label>
 <label>Email <input type="email" required></label>
       <label>Subject<input type="text" required></label>
